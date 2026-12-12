@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080d18" />
+  <meta name="description" content="CYBER AI PRO — your practical cybersecurity learning assistant." />
+  <title>CYBER AI PRO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#"><span class="brand-mark">⌘</span><span>CYBER<span class="accent"> AI</span><small>PRO CONSOLE</small></span></a>
+      <button class="new-chat" id="newChat">＋ <span>New conversation</span></button>
+      <div class="side-label">LEARNING DOMAINS</div>
+      <nav id="topics">
+        <button class="topic active" data-prompt="Teach me cybersecurity fundamentals from beginner level with a structured roadmap."><span>◈</span> Cybersecurity basics</button>
+        <button class="topic" data-prompt="Give me a practical SOC Analyst L1/L2 learning roadmap with labs."><span>▣</span> SOC Analyst L1 / L2</button>
+        <button class="topic" data-prompt="Teach me ethical hacking in an authorized home lab, step by step."><span>⌁</span> Ethical hacking</button>
+        <button class="topic" data-prompt="Explain Nmap and Wireshark with safe lab examples and commands."><span>⌖</span> Network tools</button>
+        <button class="topic" data-prompt="Teach me SIEM with Splunk and Wazuh, including detection rules and lab exercises."><span>▤</span> SIEM & detection</button>
+        <button class="topic" data-prompt="Teach me digital forensics and incident response with a safe practice lab."><span>◉</span> DFIR & forensics</button>
+        <button class="topic" data-prompt="Prepare me for a cybersecurity SOC interview with questions and answers."><span>✳</span> Interview prep</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="secure-dot"></div><span>SECURE LEARNING MODE</span></div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="mobile-brand">⌘ <b>CYBER AI <span class="accent">PRO</span></b></div>
+        <div class="status"><span class="pulse"></span><span id="connection">CHECKING SYSTEM</span></div>
+        <button class="icon-button" id="clearChat" title="Clear conversation">↺</button>
+      </header>
+
+      <section class="workspace">
+        <div class="welcome" id="welcome">
+          <div class="eyebrow"><span></span> YOUR CYBERSECURITY COPILOT</div>
+          <h1>Think deeper.<br><span>Defend smarter.</span></h1>
+          <p>Your practical AI companion for cybersecurity, ethical hacking, SOC operations, and digital forensics.</p>
+          <div class="prompt-grid">
+            <button class="prompt-card" data-prompt="Start teaching me cybersecurity from zero. Give me a roadmap and today's first practical exercise."><span>01 / FOUNDATION</span><b>Start from zero</b><small>Build strong security fundamentals</small><i>↗</i></button>
+            <button class="prompt-card" data-prompt="Create a 30-day SOC Analyst L1 practical training plan with daily labs."><span>02 / BLUE TEAM</span><b>Become a SOC analyst</b><small>Alerts, SIEM, triage, and response</small><i>↗</i></button>
+            <button class="prompt-card" data-prompt="Show me an authorized Nmap home-lab exercise, with commands and explanations."><span>03 / PRACTICE</span><b>Hands-on labs</b><small>Learn tools in a safe lab</small><i>↗</i></button>
+            <button class="prompt-card" data-prompt="Give me 15 SOC Analyst interview questions with detailed answers."><span>04 / CAREER</span><b>Prepare for interviews</b><small>Practice real-world scenarios</small><i>↗</i></button>
+          </div>
+        </div>
+        <div class="chat" id="chat" aria-live="polite"></div>
+        <div class="composer-wrap">
+          <form class="composer" id="chatForm">
+            <textarea id="message" rows="1" placeholder="Ask anything about cybersecurity..." aria-label="Your message"></textarea>
+            <button id="send" type="submit" aria-label="Send message">↑</button>
+          </form>
+          <div class="composer-note"><span>ENTER TO SEND · SHIFT + ENTER FOR NEW LINE</span><span>AI CAN MAKE MISTAKES — VERIFY COMMANDS BEFORE USE</span></div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
